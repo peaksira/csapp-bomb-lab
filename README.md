@@ -12,7 +12,7 @@ run
 
 ใช้ x/s อ่านข้อความจาก Address ที่ส่งให้ฟังก์ชันเปรียบเทียบ
 
-###คำตอบ: Border relations with Canada have never been better.
+### คำตอบ: Border relations with Canada have never been better.
 
 ### ผลการทดสอบ: ผ่าน โดยโปรแกรมแสดง Phase 1 defused. How about the next one?
 
